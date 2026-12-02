@@ -1,0 +1,1 @@
+streamlit>=1.35\nstreamlit-autorefresh>=1.0.1\nrequests>=2.31\npandas>=2.0\nnumpy>=1.26\n
